@@ -3,13 +3,13 @@
 export const SITE = {
   url: 'https://ganeshunnam.com',
   name: 'Ganesh Unnam',
-  title: 'Ganesh Unnam · Full-stack AI engineer, agentic systems and SEO / AEO, Toronto',
+  title: 'Ganesh Unnam · Full Stack Developer, websites, web apps and SEO, Toronto',
   description:
-    'Full-stack AI engineer in the Greater Toronto Area: React and Next.js front ends, Python and FastAPI back ends, agentic AI systems, and websites and stores built to rank and convert.',
+    'Full Stack Developer in the Greater Toronto Area: websites, online stores and web apps on React, Next.js, WordPress and Shopify, with Python and FastAPI back ends and AI built in where it helps, all built to rank and convert.',
   email: 'gane2506@gmail.com',
   github: 'https://github.com/Gane2506',
   linkedin: 'https://www.linkedin.com/in/ganeshunnam/',
-  role: 'Full-stack AI engineer · Agentic systems · SEO / AEO · Toronto',
+  role: 'Full Stack Developer · Websites and web apps · SEO / AEO · Toronto',
 };
 
 export const HERO = {
@@ -599,7 +599,7 @@ export const EXPERTISE = [
 export const EXPERIENCE = [
   {
     years: 'May 2026 — Nov 2026',
-    role: 'Full-Stack AI Engineer',
+    role: 'Full Stack Developer',
     org: 'RDPV Solutions · Greater Toronto Area',
     site: 'https://rdpvsolutions.ca/',
   },
