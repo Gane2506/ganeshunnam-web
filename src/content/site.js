@@ -8,7 +8,6 @@ export const SITE = {
     'Full Stack Developer in the Greater Toronto Area: websites, online stores and web apps on React, Next.js, WordPress and Shopify, with Python and FastAPI back ends and AI built in where it helps, all built to rank and convert.',
   email: 'gane2506@gmail.com',
   github: 'https://github.com/Gane2506',
-  linkedin: 'https://www.linkedin.com/in/ganeshunnam/',
   role: 'Full Stack Developer · Websites and web apps · SEO / AEO · Toronto',
 };
 
